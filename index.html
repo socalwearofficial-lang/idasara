@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Idasara Digital Growth Strategy 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f1117;
+    --cream: #f5f0e8;
+    --gold: #c9972b;
+    --gold-light: #e8c96a;
+    --teal: #1a6b6b;
+    --teal-light: #2a9d8f;
+    --muted: #6b6560;
+    --rule: rgba(15,17,23,0.12);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* GRAIN OVERLAY */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0.4;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background: var(--ink);
+    z-index: 0;
+  }
+
+  .hero-bg::after {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 70%;
+    height: 140%;
+    background: radial-gradient(ellipse at center, #1a4a3a 0%, transparent 70%);
+    opacity: 0.6;
+  }
+
+  .hero-bg::before {
+    content: '';
+    position: absolute;
+    bottom: -10%;
+    left: -5%;
+    width: 50%;
+    height: 80%;
+    background: radial-gradient(ellipse at center, #c9972b22 0%, transparent 70%);
+  }
+
+  .nav-bar {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 4rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    animation: fadeDown 0.8s ease forwards;
+  }
+
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--cream);
+    letter-spacing: 0.02em;
+  }
+
+  .nav-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--gold-light);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem 4rem 2rem;
+    animation: fadeUp 1s ease 0.2s both;
+  }
+
+  .hero-eyebrow {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .hero-eyebrow::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 7vw, 6rem);
+    font-weight: 900;
+    color: var(--cream);
+    line-height: 1.0;
+    margin-bottom: 2rem;
+    max-width: 800px;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-subtitle {
+    font-size: 1.05rem;
+    color: rgba(245,240,232,0.65);
+    max-width: 560px;
+    line-height: 1.75;
+    margin-bottom: 3rem;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+
+  .stat {
+    position: relative;
+  }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--cream);
+    line-height: 1;
+  }
+
+  .stat-num span {
+    color: var(--gold);
+  }
+
+  .stat-label {
+    font-size: 0.72rem;
+    color: rgba(245,240,232,0.5);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 0.25rem;
+  }
+
+  .stat-divider {
+    width: 1px;
+    background: rgba(255,255,255,0.15);
+    align-self: stretch;
+  }
+
+  .hero-footer {
+    position: relative;
+    z-index: 10;
+    padding: 1.5rem 4rem;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: fadeUp 1s ease 0.4s both;
+  }
+
+  .period-badge {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.68rem;
+    color: rgba(245,240,232,0.4);
+    letter-spacing: 0.1em;
+  }
+
+  .scroll-hint {
+    font-size: 0.7rem;
+    color: rgba(245,240,232,0.3);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .scroll-hint::after {
+    content: '↓';
+    animation: bounce 2s ease infinite;
+  }
+
+  /* MAIN CONTENT */
+  .main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 4rem;
+  }
+
+  /* SECTION STYLES */
+  .section {
+    padding: 6rem 0;
+    border-bottom: 1px solid var(--rule);
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .section.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 1.5rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .section-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+    flex-shrink: 0;
+    padding-top: 0.25rem;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--ink);
+  }
+
+  .section-title em {
+    font-style: italic;
+    color: var(--teal);
+  }
+
+  /* NUMBERS GRID */
+  .numbers-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border: 1px solid var(--rule);
+    margin-bottom: 3rem;
+  }
+
+  .num-card {
+    padding: 2.5rem 2rem;
+    border-right: 1px solid var(--rule);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .num-card:last-child { border-right: none; }
+
+  .num-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--teal-light);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+  }
+
+  .num-card:hover::before { transform: scaleX(1); }
+
+  .num-card-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.6rem;
+    font-weight: 900;
+    color: var(--ink);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .num-card-value .accent { color: var(--teal); }
+
+  .num-card-label {
+    font-size: 0.75rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.75rem;
+  }
+
+  .num-card-note {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  .flag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.6rem;
+    border-radius: 2px;
+    margin-top: 0.75rem;
+  }
+
+  .flag-warn { background: #fff3cd; color: #856404; }
+  .flag-good { background: #d1fae5; color: #065f46; }
+  .flag-new  { background: #dbeafe; color: #1e40af; }
+
+  .source-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+
+  .source-table th {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: left;
+    padding: 0.75rem 1rem;
+    border-bottom: 2px solid var(--ink);
+  }
+
+  .source-table td {
+    padding: 0.9rem 1rem;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: middle;
+  }
+
+  .source-table tr:hover td { background: rgba(26,107,107,0.03); }
+
+  .source-name {
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .bar-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .bar {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--teal-light);
+    opacity: 0.7;
+  }
+
+  .bar-val {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.75rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .badge {
+    display: inline-block;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 2px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .badge-ai { background: #ede9fe; color: #5b21b6; }
+  .badge-top { background: #d1fae5; color: #065f46; }
+  .badge-grow { background: #fef3c7; color: #92400e; }
+
+  /* LLM SECTION */
+  .llm-flow {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+    align-items: center;
+    gap: 0;
+    margin-bottom: 3rem;
+    background: var(--ink);
+    padding: 3rem 2.5rem;
+  }
+
+  .flow-node {
+    text-align: center;
+    padding: 1.5rem 1rem;
+  }
+
+  .flow-icon {
+    font-size: 1.8rem;
+    margin-bottom: 0.75rem;
+    display: block;
+  }
+
+  .flow-title {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.4rem;
+  }
+
+  .flow-desc {
+    font-size: 0.78rem;
+    color: rgba(245,240,232,0.55);
+    line-height: 1.4;
+  }
+
+  .flow-arrow {
+    color: var(--gold);
+    font-size: 1.2rem;
+    opacity: 0.5;
+    text-align: center;
+  }
+
+  .llm-principles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .principle-card {
+    border: 1px solid var(--rule);
+    padding: 2rem;
+    position: relative;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .principle-card:hover {
+    border-color: var(--teal-light);
+    box-shadow: 0 4px 24px rgba(26,107,107,0.08);
+  }
+
+  .p-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+    margin-bottom: 1rem;
+  }
+
+  .p-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 0.75rem;
+    line-height: 1.3;
+  }
+
+  .p-body {
+    font-size: 0.84rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .p-tag {
+    margin-top: 1rem;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    color: var(--teal);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  /* COMMUNITY SECTION */
+  .community-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .community-intro {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--muted);
+    margin-bottom: 2rem;
+  }
+
+  .community-intro strong {
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  .retention-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .retention-item {
+    display: flex;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    border: 1px solid var(--rule);
+    transition: background 0.3s ease;
+  }
+
+  .retention-item:hover { background: rgba(26,107,107,0.03); }
+
+  .r-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    width: 2.5rem;
+    text-align: center;
+  }
+
+  .r-content {}
+
+  .r-title {
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 0.3rem;
+    font-size: 0.95rem;
+  }
+
+  .r-desc {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
+  .channel-visual {
+    background: var(--ink);
+    padding: 2.5rem;
+  }
+
+  .cv-title {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 2rem;
+  }
+
+  .channel-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .ch-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .ch-icon.wa  { background: #25d366; }
+  .ch-icon.em  { background: #c9972b; }
+  .ch-icon.li  { background: #0077b5; }
+  .ch-icon.yt  { background: #ff0000; }
+  .ch-icon.web { background: #1a6b6b; }
+
+  .ch-info { flex: 1; }
+
+  .ch-name {
+    font-size: 0.82rem;
+    color: var(--cream);
+    font-weight: 500;
+    margin-bottom: 0.2rem;
+  }
+
+  .ch-role {
+    font-size: 0.7rem;
+    color: rgba(245,240,232,0.4);
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 0.05em;
+  }
+
+  .ch-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--teal-light);
+  }
+
+  /* ROADMAP */
+  .roadmap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border: 1px solid var(--rule);
+  }
+
+  .phase {
+    padding: 2.5rem 2rem;
+    border-right: 1px solid var(--rule);
+    position: relative;
+  }
+
+  .phase:last-child { border-right: none; }
+
+  .phase-header {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .phase-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--rule);
+    line-height: 1;
+  }
+
+  .phase-title {
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+
+  .phase-period {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+
+  .phase-items {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .phase-items li {
+    font-size: 0.82rem;
+    color: var(--muted);
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    line-height: 1.4;
+  }
+
+  .phase-items li::before {
+    content: '—';
+    color: var(--teal-light);
+    flex-shrink: 0;
+    font-size: 0.7rem;
+    margin-top: 0.1rem;
+  }
+
+  /* FOOTER */
+  .proposal-footer {
+    background: var(--ink);
+    padding: 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--cream);
+    font-weight: 700;
+  }
+
+  .footer-brand span { color: var(--gold); }
+
+  .footer-tagline {
+    font-size: 0.82rem;
+    color: rgba(245,240,232,0.4);
+    margin-top: 0.5rem;
+  }
+
+  .footer-meta {
+    text-align: right;
+  }
+
+  .footer-date {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    color: rgba(245,240,232,0.3);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50%       { transform: translateY(5px); }
+  }
+
+  /* DIVIDER */
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem 0 3rem;
+    color: var(--muted);
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  .divider::before, .divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+  }
+
+  @media (max-width: 900px) {
+    .nav-bar, .hero-content, .hero-footer, .main, .proposal-footer { padding-left: 2rem; padding-right: 2rem; }
+    .numbers-grid { grid-template-columns: repeat(2, 1fr); }
+    .llm-principles { grid-template-columns: 1fr; }
+    .community-layout { grid-template-columns: 1fr; }
+    .roadmap { grid-template-columns: 1fr; }
+    .roadmap .phase { border-right: none; border-bottom: 1px solid var(--rule); }
+    .llm-flow { grid-template-columns: 1fr; }
+    .flow-arrow { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+
+  <nav class="nav-bar">
+    <div class="nav-logo">Idasara</div>
+    <div class="nav-tag">Digital Growth Strategy — 2026</div>
+  </nav>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">Strategic Proposal</div>
+    <h1 class="hero-title">
+      Growing <em>Idasara</em><br>Across Every Channel
+    </h1>
+    <p class="hero-subtitle">
+      A unified strategy to optimize content for LLM search, strengthen organic reach, and build a lasting Sinhala learner community — turning one piece of content into traffic from five channels simultaneously.
+    </p>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">1.6<span>K</span></div>
+        <div class="stat-label">Active Users · 28 days</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-num">14<span>K</span></div>
+        <div class="stat-label">Total Events</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-num">1m<span> 25s</span></div>
+        <div class="stat-label">Avg. Engagement Time</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-num">5<span>+</span></div>
+        <div class="stat-label">Growth Channels Targeted</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-footer">
+    <div class="period-badge">Jan 26 – Feb 22, 2026 · idasara.org</div>
+    <div class="scroll-hint">Read proposal</div>
+  </div>
+</section>
+
+<!-- ═══════════════════ MAIN ═══════════════════ -->
+<div class="main">
+
+  <!-- SECTION 1: NUMBERS -->
+  <section class="section" id="s1">
+    <div class="section-header">
+      <div class="section-num">01 —</div>
+      <h2 class="section-title">Where the Numbers <em>Stand</em></h2>
+    </div>
+
+    <div class="numbers-grid">
+      <div class="num-card">
+        <div class="num-card-label">Active Users</div>
+        <div class="num-card-value">1,<span class="accent">6</span>00</div>
+        <div class="num-card-note">Strong base. Colombo dominates at 826 — 51% of total traffic concentrated in one city.</div>
+        <div class="flag flag-good">✓ Solid foundation</div>
+      </div>
+      <div class="num-card">
+        <div class="num-card-label">New vs Returning</div>
+        <div class="num-card-value">1.5<span class="accent">K</span></div>
+        <div class="num-card-note">1,500 new users vs. returning users is low. Retention is the key gap to close immediately.</div>
+        <div class="flag flag-warn">⚠ Retention gap</div>
+      </div>
+      <div class="num-card">
+        <div class="num-card-label">ChatGPT Referrals</div>
+        <div class="num-card-value">2<span class="accent">6</span></div>
+        <div class="num-card-note">ChatGPT is already citing Idasara organically — a strong early signal to scale aggressively.</div>
+        <div class="flag flag-new">★ LLM signal</div>
+      </div>
+      <div class="num-card">
+        <div class="num-card-label">Bounce Rate (Home)</div>
+        <div class="num-card-value">41<span class="accent">%</span></div>
+        <div class="num-card-note">Home page bounce at 41.5% — structured content and clear next steps will reduce this.</div>
+        <div class="flag flag-warn">⚠ Needs fixing</div>
+      </div>
+    </div>
+
+    <table class="source-table">
+      <thead>
+        <tr>
+          <th>Traffic Source</th>
+          <th>Sessions</th>
+          <th>Volume</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="source-name">(direct) / (none)</span></td>
+          <td><div class="bar-wrap"><div class="bar" style="width:120px"></div><span class="bar-val">741</span></div></td>
+          <td>Top channel — loyal audience returning directly</td>
+          <td><span class="badge badge-top">Top</span></td>
+        </tr>
+        <tr>
+          <td><span class="source-name">google / organic</span></td>
+          <td><div class="bar-wrap"><div class="bar" style="width:110px"></div><span class="bar-val">682</span></div></td>
+          <td>Strong SEO base, room to grow via Sinhala content</td>
+          <td><span class="badge badge-top">Top</span></td>
+        </tr>
+        <tr>
+          <td><span class="source-name">bing / organic</span></td>
+          <td><div class="bar-wrap"><div class="bar" style="width:18px"></div><span class="bar-val">67</span></div></td>
+          <td>Secondary organic — covered by same content strategy</td>
+          <td><span class="badge badge-grow">Grow</span></td>
+        </tr>
+        <tr>
+          <td><span class="source-name">linkedin.com / referral</span></td>
+          <td><div class="bar-wrap"><div class="bar" style="width:12px"></div><span class="bar-val">36</span></div></td>
+          <td>Active but small — significant growth opportunity</td>
+          <td><span class="badge badge-grow">Grow</span></td>
+        </tr>
+        <tr>
+          <td><span class="source-name">chatgpt.com / referral</span></td>
+          <td><div class="bar-wrap"><div class="bar" style="width:8px"></div><span class="bar-val">26</span></div></td>
+          <td>AI referrals emerging — optimize to amplify this</td>
+          <td><span class="badge badge-ai">AI ★</span></td>
+        </tr>
+        <tr>
+          <td><span class="source-name">editor/manage.wix.com</span></td>
+          <td><div class="bar-wrap"><div class="bar" style="width:11px"></div><span class="bar-val">68</span></div></td>
+          <td>Internal traffic — filter from GA4 immediately</td>
+          <td><span class="badge" style="background:#fee2e2;color:#991b1b">Filter</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 2: LLM OPTIMIZATION -->
+  <section class="section" id="s2">
+    <div class="section-header">
+      <div class="section-num">02 —</div>
+      <h2 class="section-title">How <em>LLM Optimization</em> Works Across All Sources</h2>
+    </div>
+
+    <div class="llm-flow">
+      <div class="flow-node">
+        <span class="flow-icon">✍️</span>
+        <div class="flow-title">Write Once</div>
+        <div class="flow-desc">Question-first format, direct answers, bilingual summary</div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">
+        <span class="flow-icon">🌐</span>
+        <div class="flow-title">Website</div>
+        <div class="flow-desc">Schema markup, FAQ pages, Academy lessons</div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">
+        <span class="flow-icon">🤖</span>
+        <div class="flow-title">LLM Citation</div>
+        <div class="flow-desc">ChatGPT, Gemini, Perplexity cite Idasara in answers</div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">
+        <span class="flow-icon">📈</span>
+        <div class="flow-title">All Channels Win</div>
+        <div class="flow-desc">Google, Bing, LinkedIn, AI referrals — one effort, five sources</div>
+      </div>
+    </div>
+
+    <div class="llm-principles">
+      <div class="principle-card">
+        <div class="p-num">01 — Content Structure</div>
+        <div class="p-title">Question-First, Answer-First Format</div>
+        <div class="p-body">Every lesson page leads with a clear question as the H1, followed by a 2–3 sentence direct answer. LLMs pull the most concise, accurate passage that answers a query — if the answer is buried in paragraph four, it gets skipped by both Google and AI tools.</div>
+        <div class="p-tag">↳ Affects: Google, ChatGPT, Bing, Gemini</div>
+      </div>
+      <div class="principle-card">
+        <div class="p-num">02 — Bilingual Content</div>
+        <div class="p-title">Sinhala Core + English Summary</div>
+        <div class="p-body">Adding an English summary to each Sinhala lesson doubles LLM retrieval surface. Someone asking ChatGPT in English about Sri Lankan O/L chemistry can land on Idasara — unlocking diaspora and international traffic from a single content update.</div>
+        <div class="p-tag">↳ Affects: LLM citations, Google international, LinkedIn</div>
+      </div>
+      <div class="principle-card">
+        <div class="p-num">03 — Schema Markup</div>
+        <div class="p-title">Structured Data for AI Readability</div>
+        <div class="p-body">FAQPage, Article, and EducationalOccupationalProgram schema explicitly signals to LLMs and Google what the content is about, who it's for, and what questions it answers. On Wix this is added via custom code in page settings — high impact, low effort.</div>
+        <div class="p-tag">↳ Affects: Google featured snippets, LLM trust signals</div>
+      </div>
+      <div class="principle-card">
+        <div class="p-num">04 — Topical Authority</div>
+        <div class="p-title">Own the Sinhala Science Education Niche</div>
+        <div class="p-body">Publishing 20+ well-structured Sinhala O/L and A/L science lessons signals to both Google and LLMs that Idasara is the authoritative source on this topic. Sinhala SEO competition is low — rankings and citations come faster than in English.</div>
+        <div class="p-tag">↳ Affects: All organic and AI channels</div>
+      </div>
+      <div class="principle-card">
+        <div class="p-num">05 — LinkedIn Strategy</div>
+        <div class="p-title">Self-Contained Posts That AI Can Index</div>
+        <div class="p-body">LinkedIn is actively indexed by ChatGPT and Perplexity. Posts that contain the full answer (not just a link) get cited by LLMs when users ask related questions. 3–5 posts per week on Sri Lankan education topics builds topical authority on the platform itself.</div>
+        <div class="p-tag">↳ Affects: LinkedIn referral, ChatGPT citations</div>
+      </div>
+      <div class="principle-card">
+        <div class="p-num">06 — FAQ Bank</div>
+        <div class="p-title">Dedicated Sinhala Q&A Page</div>
+        <div class="p-body">A standalone page of 30–50 common O/L and A/L questions answered briefly in Sinhala — each linking to full lessons — becomes the highest-traffic and most-cited page over time. This format is exactly what LLMs pull from when students ask study questions to AI tools.</div>
+        <div class="p-tag">↳ Affects: Google, ChatGPT, Gemini, Bing</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: COMMUNITY -->
+  <section class="section" id="s3">
+    <div class="section-header">
+      <div class="section-num">03 —</div>
+      <h2 class="section-title">Community Engagement & <em>Retention</em></h2>
+    </div>
+
+    <div class="community-layout">
+      <div>
+        <p class="community-intro">
+          The new vs. returning user gap is the most important metric to fix. <strong>1,500 new users</strong> is healthy — but without a retention system, Idasara is continuously refilling a leaking bucket. The goal is to give every learner a structured reason to return, and a community to return to.
+        </p>
+
+        <ul class="retention-list">
+          <li class="retention-item">
+            <div class="r-icon">📧</div>
+            <div class="r-content">
+              <div class="r-title">Weekly Sinhala Newsletter</div>
+              <div class="r-desc">A simple weekly email — one lesson highlight, one tip, one link. Sent in Sinhala to the core audience. Email is the only channel Idasara fully owns — no algorithm controls who sees it. Use Mailchimp or Brevo (free tier). This becomes the highest-ROI retention asset over time.</div>
+            </div>
+          </li>
+          <li class="retention-item">
+            <div class="r-icon">💬</div>
+            <div class="r-content">
+              <div class="r-title">WhatsApp Channel — Linked from Every Lesson</div>
+              <div class="r-desc">A WhatsApp Channel (broadcast mode, not a chaotic group) linked prominently on every Academy page and in the newsletter. Used for lesson reminders, quick quiz questions, and new content alerts. WhatsApp notifications have 5–10× higher open rates than email — making it the fastest path to recurring visits.</div>
+            </div>
+          </li>
+          <li class="retention-item">
+            <div class="r-icon">🎯</div>
+            <div class="r-content">
+              <div class="r-title">Structured Learning Paths with Progress</div>
+              <div class="r-desc">Show learners a visible course path — Lesson 1 of 8 — with progress tracking. Students have an intrinsic reason to return and complete. This also increases time on site, event count, and reduces bounce rate simultaneously. Buildable natively within Wix.</div>
+            </div>
+          </li>
+          <li class="retention-item">
+            <div class="r-icon">⏰</div>
+            <div class="r-content">
+              <div class="r-title">7-Day Re-engagement Email</div>
+              <div class="r-desc">An automated email triggered when a subscriber hasn't visited in 7 days — a gentle "continue where you left off" with a direct link to their last lesson. This catches users before they fully disengage and is the single highest-ROI retention tactic used by every major e-learning platform.</div>
+            </div>
+          </li>
+          <li class="retention-item">
+            <div class="r-icon">📝</div>
+            <div class="r-content">
+              <div class="r-title">Quiz at End of Every Lesson</div>
+              <div class="r-desc">A 5-question self-assessment at the bottom of each Academy page gives students a reason to stay longer, come back to retry, and feel progress. Directly improves bounce rate, session depth, and returning user rate in one feature — buildable without custom code on Wix.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="channel-visual">
+        <div class="cv-title">Channel Ecosystem Map</div>
+
+        <div class="channel-row">
+          <div class="ch-icon web">🌐</div>
+          <div class="ch-info">
+            <div class="ch-name">idasara.org — Source of Truth</div>
+            <div class="ch-role">All content originates here. LLM & SEO optimized.</div>
+          </div>
+          <div class="ch-dot"></div>
+        </div>
+
+        <div class="channel-row">
+          <div class="ch-icon wa">💬</div>
+          <div class="ch-info">
+            <div class="ch-name">WhatsApp Channel</div>
+            <div class="ch-role">Retention · Daily touchpoint · Highest open rate</div>
+          </div>
+          <div class="ch-dot"></div>
+        </div>
+
+        <div class="channel-row">
+          <div class="ch-icon em">📧</div>
+          <div class="ch-info">
+            <div class="ch-name">Email Newsletter</div>
+            <div class="ch-role">Retention · Weekly · Fully owned channel</div>
+          </div>
+          <div class="ch-dot"></div>
+        </div>
+
+        <div class="channel-row">
+          <div class="ch-icon li">💼</div>
+          <div class="ch-info">
+            <div class="ch-name">LinkedIn</div>
+            <div class="ch-role">Referral + LLM indexing · Diaspora reach</div>
+          </div>
+          <div class="ch-dot"></div>
+        </div>
+
+        <div class="channel-row">
+          <div class="ch-icon yt">▶</div>
+          <div class="ch-info">
+            <div class="ch-name">YouTube (Recommended)</div>
+            <div class="ch-role">New channel · Sinhala lesson videos · 2nd largest search</div>
+          </div>
+          <div class="ch-dot"></div>
+        </div>
+
+        <div style="margin-top:2rem; padding-top:2rem; border-top:1px solid rgba(255,255,255,0.1);">
+          <div style="font-family:'DM Mono',monospace;font-size:0.6rem;color:rgba(245,240,232,0.3);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1rem;">Content Flow</div>
+          <div style="font-size:0.8rem;color:rgba(245,240,232,0.55);line-height:1.8;">
+            Write lesson on website →<br>
+            Post insight on LinkedIn →<br>
+            Share link in WhatsApp Channel →<br>
+            Include in newsletter →<br>
+            LLMs discover and cite all four →<br>
+            <span style="color:var(--gold)">One effort. Five traffic sources.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: ROADMAP -->
+  <section class="section" id="s4">
+    <div class="section-header">
+      <div class="section-num">04 —</div>
+      <h2 class="section-title">Execution <em>Roadmap</em></h2>
+    </div>
+
+    <div class="roadmap">
+      <div class="phase">
+        <div class="phase-header">
+          <div class="phase-num">1</div>
+          <div>
+            <div class="phase-title">Foundation</div>
+          </div>
+        </div>
+        <div class="phase-period">Month 1 — Immediate</div>
+        <ul class="phase-items">
+          <li>Rewrite opening paragraphs of top 5 Academy pages to question-answer format</li>
+          <li>Add FAQPage schema markup to all lesson pages</li>
+          <li>Filter Wix internal traffic from Google Analytics 4</li>
+          <li>Launch WhatsApp Channel — link from every lesson page</li>
+          <li>Set up email newsletter (Mailchimp / Brevo free tier)</li>
+          <li>Build bilingual English summaries for top Sinhala lessons</li>
+        </ul>
+      </div>
+
+      <div class="phase">
+        <div class="phase-header">
+          <div class="phase-num">2</div>
+          <div>
+            <div class="phase-title">Growth</div>
+          </div>
+        </div>
+        <div class="phase-period">Month 2–3 — Build Momentum</div>
+        <ul class="phase-items">
+          <li>Publish 2–3 LinkedIn posts per week, self-contained, with links to Academy</li>
+          <li>Add quiz / self-assessment to each lesson page</li>
+          <li>Build structured learning paths with visible progress on Academy</li>
+          <li>Create dedicated Sinhala O/L FAQ Bank page (30–50 Q&As)</li>
+          <li>Set up 7-day re-engagement automated email</li>
+          <li>Begin publishing new Sinhala lesson content consistently</li>
+        </ul>
+      </div>
+
+      <div class="phase">
+        <div class="phase-header">
+          <div class="phase-num">3</div>
+          <div>
+            <div class="phase-title">Scale</div>
+          </div>
+        </div>
+        <div class="phase-period">Month 4–6 — Compound Returns</div>
+        <ul class="phase-items">
+          <li>Launch YouTube channel with Sinhala O/L lesson videos</li>
+          <li>Build full O/L and A/L subject coverage on Academy</li>
+          <li>Pursue backlinks from Sri Lankan education sites and news outlets</li>
+          <li>Review LLM citation frequency — track ChatGPT referral growth in GA4</li>
+          <li>Expand newsletter to include student stories and community highlights</li>
+          <li>Measure and optimize returning user rate monthly</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</div><!-- end main -->
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="proposal-footer">
+  <div>
+    <div class="footer-brand">Idasara<span>.</span></div>
+    <div class="footer-tagline">One content effort. Five traffic channels. A community that returns.</div>
+  </div>
+  <div class="footer-meta">
+    <div class="footer-date">Prepared — February 2026</div>
+    <div class="footer-date" style="margin-top:0.25rem;">idasara.org</div>
+  </div>
+</footer>
+
+<script>
+  // Intersection Observer for section reveals
+  const sections = document.querySelectorAll('.section');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
